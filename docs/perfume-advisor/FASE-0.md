@@ -31,7 +31,7 @@
 1. Modelo de dados: tratar cada concentração (EDT, EDP, Parfum…) como uma composição própria.
 2. Estratégia de preços inicial: inserção manual e verificador de páginas, loja a loja.
 3. Onde fica o código: um repositório novo e privado.
-4. Supabase: gratuito com cópias de segurança semanais por GitHub Actions, ou Pro.
+4. ~~Supabase~~ — decidido: 2.º projeto gratuito, com cópia de segurança semanal.
 
 ---
 
@@ -630,7 +630,7 @@ Cada fase termina com uma demonstração e testes a passar, e **só avança com 
 1. **Modelo «composição»** (secção 3.1): cada concentração é um perfume próprio, agrupado por linha; a variante é volume + formato. *Recomendo.*
 2. **Preços nesta fase:** inserção manual e verificador de páginas de produto ativado loja a loja depois de lermos os termos; feeds de afiliados ficam como caminho futuro. *Recomendo.*
 3. **Repositório:** criar um repositório **novo e privado** (`perfume-advisor`) na tua conta GitHub. Este documento fica provisoriamente em `plano-evolve/docs/perfume-advisor/` e é movido na Fase 1. *Recomendo, e preciso da tua autorização para criar o repositório.*
-4. **Supabase:** (a) 2.º projeto **gratuito** na tua organização atual, com *ping* e cópia semanal (0 €), ou (b) Pro. *Recomendo (a) para começar.*
+4. **Supabase — decidido a 13/12/2026:** 2.º projeto **gratuito** na organização atual, com *ping* anti-pausa e cópia de segurança semanal por GitHub Actions (0 €). O Pro fica como opção futura.
 
 **Decisões que tomei e podes rever:** Vite em vez de Next.js; Cloudflare Pages (ou Vercel Hobby); fixação e projeção só pela tua avaliação; estações climatológicas; pesos dos motores (secção 8); pesquisa e recomendações no dispositivo; login por palavra-passe em vez de *magic link*; consultor por regras antes de IA.
 
